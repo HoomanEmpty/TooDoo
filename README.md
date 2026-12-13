@@ -82,7 +82,7 @@ task show
 If you want to install straight from GitHub (replace the placeholder with the real address of the repository):
 
 ```bash
-pip install git+https://github.com/<your-username>/TooDoo.git
+pip install git+https://github.com/HoomanEmpty/TooDoo.git
 ```
 
 ### Run without installing
